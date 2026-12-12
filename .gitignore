@@ -1,0 +1,34 @@
+# Burguer House — burger-house (landing pública, repositório público)
+# Nunca commitar credenciais ou dados de clientes.
+# Este arquivo NÃO ignora a landing oficial, redirecionamentos,
+# cópias *-anterior-*, imagens nem o README.
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+*service-account*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+
+# Dependências e logs (se um dia houver build)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# Backups e exportações (guardar fora do repo público)
+backups/
+exports/
+*.csv
+*.bak
