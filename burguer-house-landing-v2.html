@@ -10,6 +10,8 @@
   <meta property="og:title" content="Burguer House — O lanche de sempre, com hambúrguer artesanal">
   <meta property="og:description" content="Seu lanche tradicional com o diferencial do hambúrguer artesanal. Confira o cardápio da Burguer House.">
   <meta property="og:image" content="https://danymalaguttimika-afk.github.io/burger-house/burguer-house-banner-familia.webp">
+  <meta property="og:image:alt" content="Família reunida à mesa aproveitando hambúrgueres da Burguer House">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://danymalaguttimika-afk.github.io/burger-house/burguer-house-landing-v2.html">
   <link rel="canonical" href="https://danymalaguttimika-afk.github.io/burger-house/burguer-house-landing-v2.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,6 +24,9 @@
     html{scroll-behavior:smooth;scroll-padding-top:88px}
     body{font-family:Inter,system-ui,sans-serif;background:var(--coal);color:var(--cream);min-width:320px;overflow-x:hidden}
     a{color:inherit}
+    a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+    .skip-link{position:absolute;left:16px;top:-60px;z-index:20;background:var(--gold);color:#22150c;font-weight:800;padding:12px 18px;border-radius:999px;text-decoration:none;transition:top .2s}
+    .skip-link:focus-visible{top:14px}
     .container{width:min(var(--container),calc(100% - 40px));margin-inline:auto}
     .site-header{position:absolute;inset:0 0 auto;z-index:10;border-bottom:1px solid rgba(255,255,255,.16);background:linear-gradient(180deg,rgba(17,12,11,.62),rgba(17,12,11,.08))}
     .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
@@ -50,9 +55,9 @@
     .button-primary{background:var(--gold);color:#21150d;box-shadow:0 12px 28px #0005}
     .button-primary:hover{background:#ffd978}
     .button-secondary{border:1px solid rgba(255,255,255,.34);background:rgba(22,16,14,.5);color:#fff;backdrop-filter:blur(8px)}
-    .hero-note{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:28px;color:#f1e7dc;font-size:.78rem;font-weight:700}
-    .hero-note span{display:inline-flex;align-items:center;gap:7px}
-    .hero-note span::before{content:"✓";display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#f5c45122;color:var(--gold);font-size:.7rem}
+    .hero-note{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:28px;color:#f1e7dc;font-size:.78rem;font-weight:700;list-style:none}
+    .hero-note li{display:inline-flex;align-items:center;gap:7px}
+    .hero-note li::before{content:"✓";display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#f5c45122;color:var(--gold);font-size:.7rem}
     .section{padding:92px 0}
     .section-head{max-width:700px;margin:0 auto 42px;text-align:center}
     .section-head .eyebrow{justify-content:center}
@@ -100,10 +105,11 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239f292d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='24' font-weight='bold' fill='%23f3c251'%3EBH%3C/text%3E%3C/svg%3E">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <nav class="container nav" aria-label="Navegação principal">
-      <a class="brand" href="#top" aria-label="Burguer House — início">
-        <img src="https://danymalaguttimika-afk.github.io/burger-house/burguer-house-logo-landing.webp" alt="">
+      <a class="brand" href="#conteudo" aria-label="Burguer House — início">
+        <img src="https://danymalaguttimika-afk.github.io/burger-house/burguer-house-logo-landing.webp" alt="" width="50" height="50" decoding="async">
         <span class="brand-copy"><span class="brand-name">BURGUER HOUSE</span><span class="brand-sub">DELIVERY</span></span>
       </a>
       <div class="nav-links">
@@ -112,9 +118,9 @@
       </div>
     </nav>
   </header>
-  <main id="top">
+  <main id="conteudo" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-photo" src="https://danymalaguttimika-afk.github.io/burger-house/burguer-house-banner-familia.webp" alt="Família reunida à mesa aproveitando hambúrgueres" fetchpriority="high">
+      <img class="hero-photo" src="https://danymalaguttimika-afk.github.io/burger-house/burguer-house-banner-familia.webp" alt="Família reunida à mesa aproveitando hambúrgueres" fetchpriority="high" decoding="async">
       <div class="container hero-content">
         <div class="eyebrow">O tradicional com diferencial artesanal</div>
         <h1 id="hero-title">O lanche de sempre.<br><span>Com hambúrguer artesanal.</span></h1>
@@ -123,14 +129,14 @@
           <a class="button button-primary" href="https://danymalaguttimika-afk.github.io/card-pio-/burguer-house-cardapio-dados.html">Ver cardápio <span aria-hidden="true">→</span></a>
           <a class="button button-secondary" href="#diferencial">Conhecer a Burguer House</a>
         </div>
-        <div class="hero-note" aria-label="Destaques"><span>Lanches tradicionais</span><span>Hambúrguer artesanal</span><span>Delivery</span></div>
+        <ul class="hero-note" aria-label="Destaques"><li>Lanches tradicionais</li><li>Hambúrguer artesanal</li><li>Delivery</li></ul>
       </div>
     </section>
-    <section class="section" id="diferencial">
+    <section class="section" id="diferencial" aria-labelledby="diferencial-title">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">O nosso diferencial</div>
-          <h2>O tradicional continua.<br><span>O hambúrguer é artesanal.</span></h2>
+          <h2 id="diferencial-title">O tradicional continua.<br><span>O hambúrguer é artesanal.</span></h2>
           <p class="section-intro">A ideia é simples: manter o estilo de lanche que você já conhece e colocar o hambúrguer artesanal no centro do sabor.</p>
         </div>
         <div class="features">
@@ -148,7 +154,7 @@
           <p>Um clássico para a sua pausa, para o jantar ou para dividir um momento gostoso com quem você gosta.</p>
           <a class="button button-primary" href="https://danymalaguttimika-afk.github.io/card-pio-/burguer-house-cardapio-dados.html">Escolher meu lanche <span aria-hidden="true">→</span></a>
         </div>
-        <div class="story-photo"><img src="https://danymalaguttimika-afk.github.io/card-pio-/burguer-house-banner-fome.jpg" alt="Hambúrguer artesanal servido à mesa" loading="lazy"></div>
+        <div class="story-photo"><img src="https://danymalaguttimika-afk.github.io/card-pio-/burguer-house-banner-fome.jpg" alt="Hambúrguer artesanal servido à mesa" loading="lazy" decoding="async"></div>
       </div>
     </section>
     <section class="closing">
